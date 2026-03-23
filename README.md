@@ -8,7 +8,7 @@ This project allows users to create, edit, delete, and search notes in a clean d
 
 ## 🚀 Live Demo
 
-👉 
+👉 https://johnyisbackk.github.io/js-notes-app/
 
 ---
 

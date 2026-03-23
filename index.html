@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Notes App PRO</title>
+  </head>
+  <body>
+    <div class="notes-shell">
+      <header class="notes-hero">
+        <p class="notes-tag">Productivity Workspace</p>
+        <h1 class="notes-title">Notes App PRO</h1>
+        <p class="notes-subtitle">
+          Capture your ideas, organize your thoughts, and keep your notes in one
+          clean modern space.
+        </p>
+      </header>
+
+      <main class="notes-layout">
+        <section class="composer-card">
+          <div class="section-heading">
+            <h2>Create Note</h2>
+            <p>Write a title and description for your new note.</p>
+          </div>
+
+          <form id="noteForm" class="note-form">
+            <div class="input-block">
+              <label for="noteTitle">Note Title</label>
+              <input
+                type="text"
+                id="noteTitle"
+                placeholder="Enter note title"
+              />
+            </div>
+
+            <div class="input-block">
+              <label for="noteContent">Note Content</label>
+              <textarea
+                id="noteContent"
+                rows="7"
+                placeholder="Write your note here..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="primary-btn" id="addNoteBtn">
+              Add Note
+            </button>
+          </form>
+        </section>
+
+        <section class="notes-panel">
+          <div class="notes-panel-top">
+            <div class="section-heading">
+              <h2>Your Notes</h2>
+              <p>Search, review and manage your saved notes.</p>
+            </div>
+
+            <div class="search-box">
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search notes..."
+              />
+            </div>
+          </div>
+
+          <div class="empty-notes-state" id="emptyNotesState">
+            <div class="empty-badge">📝</div>
+            <h3>No notes yet</h3>
+            <p>
+              Create your first note to start building your personal note
+              collection.
+            </p>
+          </div>
+
+          <div class="notes-grid" id="notesGrid">
+            <!-- Notes will be rendered here -->
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
